@@ -98,4 +98,4 @@ python tools\phone.py result.jpg tap 200 400 scroll 5
 
 ## 许可
 
-`firmware/libraries/BLE` 使用 Apache License 2.0，见该目录的 `LICENSE` 和 `NOTICE`。
+本项目自己的代码使用 [MIT](LICENSE) 许可。例外：`firmware/libraries/BLE` 使用 Apache License 2.0，见该目录的 `LICENSE` 和 `NOTICE`。
